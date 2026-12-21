@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I’m Albie 👋
 
-<!--
-**AlbieTan/AlbieTan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an undergraduate in NTU’s Renaissance Engineering Programme, interested in technical product and project management, and startups.
 
-Here are some ideas to get you started:
+My background spans engineering, project delivery and early-stage entrepreneurship. I enjoy connecting hardware, software and business to understand what people need and build something they can use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I co-founded AEGIS, a wearable AI rehabilitation venture, and build software side projects with AI assistance—sometimes to explore a product idea, sometimes simply to revisit a childhood game.
+
+**A few things I’ve worked on:**
+
+- **[Expedia Trip Hub](https://github.com/AlbieTan/expedia-integrated-trip-hub):** A student case study and interactive prototype exploring connected travel planning and service recovery.
+- **[GentleCatch](https://github.com/AlbieTan/tech4good-gentlecatch):** A camera-controlled movement game developed for an active ageing centre.
+- **[Buddyfight Duel Simulator](https://github.com/AlbieTan/buddyfight-duel-simulator):** Bringing a childhood card game into the browser, with CPU duels, deck building and multiplayer.
+- **[BusTech Blender Toolkit](https://github.com/AlbieTan/bustech-blender-toolkit):** Reusable models and animation scripts visualising our team’s autonomous vehicle accessibility concept.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/albie-tan/)
