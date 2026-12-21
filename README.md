@@ -13,11 +13,9 @@ I co-founded AEGIS, a wearable AI rehabilitation venture, and build software sid
 - **[Buddyfight Duel Simulator](https://github.com/AlbieTan/buddyfight-duel-simulator):** Bringing a childhood card game into the browser, with CPU duels, deck building and multiplayer.
 - **[BusTech Blender Toolkit](https://github.com/AlbieTan/bustech-blender-toolkit):** Reusable models and animation scripts visualising our team’s autonomous vehicle accessibility concept.
 
-### Collaborative contributions
+**I’ve also contributed to:**
 
-I’ve also contributed to projects with other teams:
-
-- **[HealEduTech](https://github.com/gsharsh/HealEduTech):** A bilingual library platform for a community in Vietnam. I contributed to catalogue management, lending workflows and student reading access.
-- **[RailTech](https://github.com/Hakrrrm/Railtech):** Our team’s LRT maintenance project, which won **1st place at the Singapore RailTech Grand Challenge 2026**. I contributed to the React dashboard and Supabase integration to present mileage data for maintenance planning.
+- **[HealEduTech](https://github.com/gsharsh/HealEduTech):** Catalogue management, lending workflows and student reading access for a bilingual library platform in Vietnam.
+- **[RailTech](https://github.com/Hakrrrm/Railtech):** React dashboard and Supabase integration for our team’s LRT maintenance project, which won 1st place at the Singapore RailTech Grand Challenge 2026.
 
 [Find me on LinkedIn](https://www.linkedin.com/in/albie-tan/)
